@@ -1,0 +1,6 @@
+模型: checkpoints/best_model_phi0.pth
+检测率: 96.32%
+平均 ADD: 1.32 cm
+ADD 准确率: 99.04%
+平均旋转误差: 1.36°
+平均平移误差: 1.22 cm
